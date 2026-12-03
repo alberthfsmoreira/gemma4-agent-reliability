@@ -1,0 +1,12 @@
+name: verificador
+model: gemma-4-31b-it-qat-w4a16-ct
+description: checks the diff against the problem statement, runs one targeted test, submits or names the next change
+include_contents: none
+instruction: !include ../prompts/verificador.md
+output_key: veredito
+tools:
+  - run_command
+  - read_file
+  - get_status
+  - submit_patch
+generate_content_config: !include ../configs/sampling_verificador.yaml

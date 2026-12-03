@@ -1,0 +1,7 @@
+name: laco
+agent_class: LoopAgent
+description: verifier checks and submits, or names one change; executor makes it with a clean context
+max_iterations: 3
+sub_agents:
+  - config_path: sub_agents/verificador.yaml
+  - config_path: sub_agents/executor.yaml

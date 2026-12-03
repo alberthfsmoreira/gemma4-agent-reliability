@@ -1,0 +1,13 @@
+name: executor
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: fresh context each turn; does only the assignment handed by the guardian
+include_contents: none
+instruction: !include ../prompts/executor.md
+output_key: relatorio
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+generate_content_config: !include ../configs/sampling_executor.yaml

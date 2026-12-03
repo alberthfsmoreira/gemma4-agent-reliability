@@ -1,0 +1,6 @@
+name: trilho2
+agent_class: SequentialAgent
+description: the v3 solver works first, unchanged; then a verifier checks and, if needed, an executor tries the missing change or another way
+sub_agents:
+  - config_path: sub_agents/solucionador.yaml
+  - config_path: sub_agents/laco.yaml

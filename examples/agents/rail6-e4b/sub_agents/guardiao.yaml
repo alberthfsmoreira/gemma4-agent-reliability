@@ -1,0 +1,7 @@
+name: guardiao
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: keeps the contract and hands out one item, fix or pivot at a time; no tools
+include_contents: none
+instruction: !include ../prompts/guardiao.md
+output_key: item
+generate_content_config: !include ../configs/sampling_guardiao.yaml

@@ -1,0 +1,37 @@
+id,family,model,date_utc,public_score,private_score,output_bytes,description
+v1,early-prompt,31B,2026-10-03 16:39,0.08,0.10,82549,"first agent: localize-reproduce-fix prompt, 4.5 min, 40 calls"
+kit-v4.1,early-prompt,31B,2026-10-04 05:03,0.08,0.08,84186,orientation + test-bubble prompt kit
+base45,official-prompt,31B,2026-10-05 13:17,0.12,0.12,95490,"official prompt alone, 4.5 min, 40 calls"
+base50,official-prompt,31B,2026-10-06 16:47,0.10,0.10,97985,"official prompt alone, 5.0 min"
+base45-rep1,official-prompt,31B,2026-10-07 14:14,0.10,0.10,84710,identical resubmission of base45
+base45-rep2,official-prompt,31B,2026-10-08 09:49,0.13,0.13,78841,identical resubmission of base45
+budgetfit,v3-family,31B,2026-10-10 04:47,0.18,0.13,99815,"public Budget-Fit single agent (W. E. Henao), exact copy"
+duo,multi-agent,31B,2026-10-11 00:30,0.13,0.15,81526,"two agents: A decides, B claims (2 attempts)"
+bf-rule,v3-family,31B,2026-10-12 10:14,0.15,0.13,98214,Budget-Fit + 2 prompt rules
+v3,v3-replica,31B,2026-10-13 18:42,0.18,0.15,103181,v3 package (identical replicas below)
+v3-12B,smaller-model,12B,2026-10-14 19:48,0.05,0.03,62124,same v3 package on Gemma 4 12B
+igor-v2,v3-family,31B,2026-10-15 16:02,0.18,0.13,97935,"public budget-aware package, exact copy"
+v3-r2,v3-replica,31B,2026-10-17 23:16,0.17,0.17,106163,identical v3 package
+v3-r3,v3-replica,31B,2026-10-18 19:12,0.15,0.17,92862,identical v3 package
+v5ev,v3-family,31B,2026-10-19 20:43,0.15,0.13,100069,v3 + forced evidence step (git grep) before first edit
+v3-r4,v3-replica,31B,2026-10-22 21:06,,,,"identical v3 package (platform failure, no score)"
+v6ev,v3-family,31B,2026-10-24 22:41,0.17,0.17,98720,v3 + evidence tool (definition/callers/tests)
+v3-r5,v3-replica,31B,2026-10-27 00:17,0.18,0.15,101997,identical v3 package
+v3-r6,v3-replica,31B,2026-10-28 23:19,0.24,0.12,125592,identical v3 package
+v3t1,v3-family,31B,2026-10-30 00:12,0.17,0.17,109494,"v3 + temperature 1.0, top_k 64"
+v12c,v3-family,31B,2026-10-31 21:16,0.22,0.15,127077,v3 + fallback through run_command after parser refusal
+v3en,v3-family,31B,2026-11-07 13:19,0.20,0.20,107773,v3 + verbatim problem statement repeated at end of system prompt
+v12c-r10,v3-family,31B,2026-11-08 17:07,0.15,0.15,115743,v12c + 10 min clock
+v3+lora600,lora,31B,2026-11-11 22:28,0.12,0.12,132871,"v3 + LoRA on open trajectories (checkpoint 600/1800), 6 min clock"
+v3+lora1800,lora,31B,2026-11-13 20:38,0.06,0.12,107958,"v3 + LoRA on open trajectories (full 1800), 6 min clock"
+v3-e4b,small-model,E4B,2026-11-14 15:04,0.03,0.03,111875,v3 package on Gemma 4 E4B
+largada2-e4b,small-model,E4B,2026-11-15 03:37,0.05,0.03,87034,E4B + first action = ready-made context dump
+rail5-e4b,small-model,E4B,2026-11-16 23:30,0.03,0.03,116785,"E4B multi-agent rail (planner, searcher, guardian, executor, verifier)"
+rail6-e4b,small-model,E4B,2026-11-17 19:53,0.06,0.01,88156,E4B rail where only the executor has tools
+rail7.1-e4b,small-model,E4B,2026-11-18 20:05,0.03,0.03,45965,E4B rail with two attempts in parts
+pub-e4b,small-model,E4B,2026-11-20 19:57,0.03,0.03,86718,"public E4B package, exact copy"
+pub-e4b-t0,small-model,E4B,2026-11-23 20:22,0.03,0.01,57039,public E4B package with thinking budget 0
+v3-r7,v3-replica,31B,2026-11-25 05:57,0.15,0.13,96533,identical v3 package
+v3-r8,v3-replica,31B,2026-11-27 21:45,0.17,0.13,111030,identical v3 package
+v3-r9,v3-replica,31B,2026-11-29 07:45,0.01,0.00,31719,identical v3 package (run produced almost no output)
+v3-r10,v3-replica,31B,2026-11-30 13:44,0.18,0.13,106628,identical v3 package

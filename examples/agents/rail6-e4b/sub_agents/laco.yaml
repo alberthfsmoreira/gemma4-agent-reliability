@@ -1,0 +1,8 @@
+name: laco
+agent_class: LoopAgent
+description: guardian hands locate/fix/pivot, executor (only tool user) searches and edits, verifier tests and submits
+max_iterations: 6
+sub_agents:
+  - config_path: sub_agents/guardiao.yaml
+  - config_path: sub_agents/executor.yaml
+  - config_path: sub_agents/verificador.yaml

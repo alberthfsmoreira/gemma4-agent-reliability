@@ -1,0 +1,6 @@
+name: planejador
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: extracts 3 grep identifiers and 2 test keywords; no tools
+instruction: !include ../prompts/planejador.md
+output_key: chaves
+generate_content_config: !include ../configs/sampling_planejador.yaml

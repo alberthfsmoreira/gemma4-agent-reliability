@@ -1,0 +1,13 @@
+name: executor
+model: gemma-4-31b-it-qat-w4a16-ct
+description: fresh context; makes only the change named by the verifier
+include_contents: none
+instruction: !include ../prompts/executor.md
+output_key: relatorio
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+generate_content_config: !include ../configs/sampling.yaml

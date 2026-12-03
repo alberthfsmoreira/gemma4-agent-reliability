@@ -1,0 +1,7 @@
+name: trilho6
+agent_class: SequentialAgent
+description: toolless keyword planner + error-aware loop where only the executor uses tools (its first action is the search) + safe finalizer
+sub_agents:
+  - config_path: sub_agents/planejador.yaml
+  - config_path: sub_agents/laco.yaml
+  - config_path: sub_agents/finalizador.yaml
